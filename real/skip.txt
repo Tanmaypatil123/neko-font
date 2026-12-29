@@ -1,0 +1,3 @@
+cat_sit_far832_02 cat_sit_far832_06 cat_sit_far832_07 cat_sit_far832_27 cat_sit_far832_32 cat_sit_far832_42 cat_sit_07
+cat_walk_far832_03 cat_walk_far832_29 cat_walk_far832_37
+dog_sit_far832_02 dog_sit_far832_07 dog_sit_far832_42 dog_walk_far832_37

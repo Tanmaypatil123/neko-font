@@ -1,0 +1,8 @@
+__pycache__/
+*.npy
+*-label.npz
+**/out/*
+!**/out/.gitkeep
+!mix/out/raw.npz
+video/clips*/
+*.log

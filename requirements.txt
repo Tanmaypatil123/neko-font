@@ -1,0 +1,9 @@
+torch
+numpy
+scipy
+pillow
+fonttools
+uharfbuzz
+brotli
+# only for making new AI clips (video/):
+# modal opencv-python-headless imageio[ffmpeg]
